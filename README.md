@@ -11,4 +11,4 @@ In my spare time I run a self-hosted home lab, and most of what I publish here c
 - [vw-exec](https://github.com/pjrobot/vw-exec): run a command with Vaultwarden secrets in its environment, without printing them.
 - [awesome-pjrobot](https://github.com/pjrobot/awesome-pjrobot): the software and tools I use and recommend.
 
-**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/peter-ramsay1988)
+**Elsewhere:** [peterjamesramsay.com](https://www.peterjamesramsay.com) · [LinkedIn](https://www.linkedin.com/in/peter-ramsay1988)
