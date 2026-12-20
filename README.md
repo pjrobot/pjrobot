@@ -1,6 +1,6 @@
 ### Hi, I'm Peter 👋
 
-I'm a senior software engineer and team lead in the UK, and I've spent 13 years working across languages, platforms and industries. My work has included aerospace-certified firmware, defence software, industrial inkjet and machine-vision systems, and full-stack web platforms. These days I write Rust and TypeScript at Simworx, building motion-simulation and dark-ride attractions for theme parks. I also lead teams and help engineers grow.
+I'm a senior software engineer and former team lead in the UK, and I've spent 13 years working across languages, platforms and industries. My work has included aerospace-certified firmware, defence software, industrial inkjet and machine-vision systems, and full-stack web platforms. These days I write Rust and TypeScript at Simworx, building motion-simulation and dark-ride attractions for theme parks. I also help engineers grow.
 
 In my spare time I run a self-hosted home lab, and most of what I publish here comes out of it.
 
@@ -11,4 +11,4 @@ In my spare time I run a self-hosted home lab, and most of what I publish here c
 - [vw-exec](https://github.com/pjrobot/vw-exec): run a command with Vaultwarden secrets in its environment, without printing them.
 - [awesome-pjrobot](https://github.com/pjrobot/awesome-pjrobot): the software and tools I use and recommend.
 
-**Elsewhere:** [peterjamesramsay.com](https://www.peterjamesramsay.com) · [LinkedIn](https://www.linkedin.com/in/peter-ramsay1988)
+**Elsewhere:** [peterjamesramsay.com](https://peterjamesramsay.com) · [LinkedIn](https://www.linkedin.com/in/peter-ramsay1988/)
